@@ -2,7 +2,6 @@
  <img width="1024" alt="HappyQuest" src="public/landingPage.png">
 </a>
 
-
 A task and reward application designed for parents and children to foster positive habits and engagement.
 
 ## Features
@@ -17,8 +16,6 @@ A task and reward application designed for parents and children to foster positi
 - **Role-Based Access:** Differentiates between parent and child functionalities.
 - **Dark Mode Support:** User-friendly interface with a toggle for dark mode.
 
----
-
 ## Tech Stack
 
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, DaisyUI
@@ -26,43 +23,6 @@ A task and reward application designed for parents and children to foster positi
 - **API:** Next.js API Routes
 - **Authentication:** JWT (JSON Web Tokens)
 - **Database:** PostgreSQL
-
----
-
-## Installation
-
-To set up HappyQuest locally, follow these steps:
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/strahinjazoranovic/HappyQuest.git
-    cd HappyQuest
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
-
-3.  **Set up environment variables:**
-    Create a .env file in the root directory and copy the fields provided in .env.example and configure your PostgreSQL connection details
-
-4.  **Database Setup:**
-    Ensure you have a PostgreSQL database set up and the necessary tables are found in database/database.sql(currently empty, will be updated soon with the correct database structure).
-
-5.  **Run the development server:**
-    ```bash
-    npm run dev
-    # or
-    yarn dev
-    ```
-
-6.  **Access the application:**
-    Open your browser and navigate to `http://localhost:3000`.
-
----
 
 ## Usage
 
@@ -85,11 +45,7 @@ HappyQuest is designed for families to manage tasks and rewards collaboratively.
 4.  **Complete Tasks:** Mark tasks as complete to earn points.
 5.  **View Points:** Track your earned points and your position on the leaderboard.
 
----
-
 ## Project Structure
-
-The project follows a standard Next.js structure:
 
 ```
 HappyQuest/
@@ -135,15 +91,6 @@ HappyQuest/
 └── README.md
 ```
 
-### Key Directories
+## Footer
 
-* `src/app/api/` — API routes for creating and fetching guns, attachments, and loadouts.
-* `src/app/child/[id]` — Child dashboard page.
-* `src/app/dashboard/[id]` —  Parent dashboard page
-* `src/app/login/` — Login page
-* `src/app/ui/` — Shared UI components and global styles.
-* `public/` — Static images and logos used throughout the application.
-
-## Developer
-
-Developed by [strahinjazoranovic](https://github.com/strahinjazoranovic).
+**[HappyQuest](https://github.com/strahinjazoranovic/HappyQuest)** | Developed by [strahinjazoranovic](https://github.com/strahinjazoranovic).
